@@ -7,9 +7,12 @@ import Foto from '@/components/ui/Foto'
 import Tuer from '@/components/ui/Tuer'
 import Personenzeile from '@/components/ui/Personenzeile'
 import ReferenzenWechsel from '@/components/ui/ReferenzenWechsel'
+import ArtikelKarte from '@/components/ui/ArtikelKarte'
+import Knopf from '@/components/ui/Knopf'
 import T from '@/components/ui/T'
-import { FOTO, LINKS, SEITE1 as S } from '@/content/texte'
+import { FOTO, LINKS, SEITE1 as S, WISSEN } from '@/content/texte'
 import { referenzenStart } from '@/lib/referenzen'
+import { veroeffentlicht, WISSEN_ROUTE } from '@/lib/artikel'
 
 export const metadata: Metadata = {
   title: { absolute: S.title },
@@ -18,6 +21,8 @@ export const metadata: Metadata = {
 }
 
 export default function Weiche() {
+  // Wissen & Impulse: die drei jüngsten veröffentlichten Beiträge. Ohne Beitrag entfällt der Abschnitt.
+  const neueste = veroeffentlicht().slice(0, 3)
   return (
     <>
       <Navigation bereich="weiche" />
@@ -74,6 +79,31 @@ export default function Weiche() {
             </div>
           </div>
         </section>
+
+        {neueste.length ? (
+          <section className="bg-white" aria-labelledby="wissen-impulse">
+            <div className="container-b pb-12 lg:pb-16">
+              <div className="border-t border-navy/20 pt-12 lg:pt-16">
+              <h2 id="wissen-impulse" className="text-[1.375rem] lg:text-[2rem]">
+                {WISSEN.h1}
+              </h2>
+              <p className="mt-3 max-w-[800px]">
+                <T>{WISSEN.einleitung}</T>
+              </p>
+              <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+                {neueste.map((a) => (
+                  <ArtikelKarte key={a.slug} artikel={a} />
+                ))}
+              </div>
+              <p className="mt-6">
+                <Knopf href={WISSEN_ROUTE} zweite>
+                  {WISSEN.cta}
+                </Knopf>
+              </p>
+              </div>
+            </div>
+          </section>
+        ) : null}
 
         {/* Weiss wie jeder letzte Abschnitt (hebt sich vom Fuss ab), zum Porträt trennt eine feine Linie. */}
         <section className="bg-white">

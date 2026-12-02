@@ -85,6 +85,20 @@ export const SEITE1 = {
   },
 } as const
 
+// Wissen & Impulse (Konzept im Vault: 03 Bereiche/Website bundu.ch/Wissen und Impulse – Konzept). Artikel in content/artikel/.
+export const WISSEN = {
+  title: 'Wissen & Impulse | B&U BundU®',
+  description:
+    'Fachbeiträge und praktische Anregungen zu Beziehung, Erziehung und Kinderschutz für Eltern, Fachpersonen und Einrichtungen.',
+  h1: 'Wissen & Impulse',
+  unterzeile: 'Für Eltern, Fachpersonen und Einrichtungen.',
+  einleitung:
+    'Was stärkt Kinder und Jugendliche? Wie bleiben Erwachsene auch in schwierigen Situationen handlungsfähig? Hier finden Sie verständliche Fachbeiträge und praktische Anregungen zu Beziehung, Erziehung und Kinderschutz.',
+  cta: 'Wissen & Impulse entdecken',
+  zurueck: 'Alle Beiträge',
+  weitere: 'Weitere Beiträge',
+} as const
+
 export const SEITE2 = {
   title: 'Für Fachpersonen und Einrichtungen | B&U BundU®',
   description:

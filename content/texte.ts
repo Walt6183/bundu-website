@@ -93,7 +93,7 @@ export const WISSEN = {
   h1: 'Wissen & Impulse',
   unterzeile: 'Für Eltern, Fachpersonen und Einrichtungen.',
   einleitung:
-    'Was stärkt Kinder und Jugendliche? Wie bleiben Erwachsene auch in schwierigen Situationen handlungsfähig? Hier finden Sie verständliche Fachbeiträge und praktische Anregungen zu Beziehung, Erziehung und Kinderschutz.',
+    'Was stärkt Kinder und Jugendliche? Wie bleiben Erwachsene auch in schwierigen Situationen handlungsfähig? Hier findest du verständliche Fachbeiträge und praktische Anregungen zu Beziehung, Erziehung und Kinderschutz.',
   cta: 'Wissen & Impulse entdecken',
   zurueck: 'Alle Beiträge',
   weitere: 'Weitere Beiträge',

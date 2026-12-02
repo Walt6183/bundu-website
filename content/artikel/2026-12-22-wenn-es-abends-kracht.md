@@ -47,7 +47,7 @@ Wenn Konflikte über längere Zeit eskalieren, wenn jemand verletzt wird oder du
 
 ## Der nächste Schritt
 
-Im kostenlosen Webinar «Der 18-Uhr-Moment» zeige ich dir Schritt für Schritt, wie du dein Muster erkennst, deinen eigenen Anker findest und mit welchem Satz der Aufschub gelingt. Dazu kommt ein vierter Baustein: wie du klar wirst, ohne zu drohen. [Zum Webinar «Der 18-Uhr-Moment»](https://webinare.bundu.ch/r/test-123)
+Im kostenlosen Webinar «Der 18-Uhr-Moment» zeige ich dir Schritt für Schritt, wie du dein Muster erkennst, deinen eigenen Anker findest und mit welchem Satz der Aufschub gelingt. Dazu kommt ein vierter Baustein: wie du klar wirst, ohne zu drohen. [Zum Webinar «Der 18-Uhr-Moment»](https://kurzlink.ch/14-Tage)
 
 **Walter Uehli · B&U BundU® · Sozialpädagoge und Coach für Neue Autorität**
 

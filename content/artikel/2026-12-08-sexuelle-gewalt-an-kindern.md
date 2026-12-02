@@ -6,14 +6,14 @@ rubrik: Kinderschutz
 zielgruppe: Eltern und Fachpersonen
 autor: Walter Uehli
 status: veroeffentlicht
-teaser: Wie Sie Hinweise einordnen, einem Kind zuhören und passende Unterstützung finden. Mit Schweizer Melderegeln und geprüften Anlaufstellen.
+teaser: Wie du Hinweise einordnest, einem Kind zuhörst und passende Unterstützung findest. Mit Schweizer Melderegeln und geprüften Anlaufstellen.
 ---
 
-Wenn ein Kind von einem Übergriff erzählt, kann das bei Erwachsenen vieles auslösen: Sorge, Wut, Zweifel oder die Angst, etwas falsch zu machen. Sie müssen diese Situation nicht allein klären. Was das Kind jetzt braucht, sind Erwachsene, die zuhören, seinen Schutz ernst nehmen und fachliche Unterstützung holen.
+Wenn ein Kind von einem Übergriff erzählt, kann das bei Erwachsenen vieles auslösen: Sorge, Wut, Zweifel oder die Angst, etwas falsch zu machen. Du musst diese Situation nicht allein klären. Was das Kind jetzt braucht, sind Erwachsene, die zuhören, seinen Schutz ernst nehmen und fachliche Unterstützung holen.
 
 Sexuelle Gewalt betrifft Familien ebenso wie Schulen, Vereine und andere Einrichtungen. Kinderschutz beginnt deshalb im Alltag: damit, wie wir mit Grenzen umgehen, wie ansprechbar wir sind und ob klar ist, wer bei einem Verdacht handelt.
 
-**Bei akuter Gefahr rufen Sie die Polizei unter 117. Bei einem medizinischen Notfall wählen Sie 144.** Die Beratungsangebote weiter unten unterstützen Sie bei der Einschätzung und bei den nächsten Schritten. [Notrufnummern des Bundesamts für Kommunikation](https://www.bakom.admin.ch/de/weitere-nummern-kostenpflichtig-oder-gratis)
+**Bei akuter Gefahr ruf die Polizei unter 117. Bei einem medizinischen Notfall wähl die 144.** Die Beratungsangebote weiter unten unterstützen dich bei der Einschätzung und bei den nächsten Schritten. [Notrufnummern des Bundesamts für Kommunikation](https://www.bakom.admin.ch/de/weitere-nummern-kostenpflichtig-oder-gratis)
 
 ## Was die Zahlen tatsächlich aussagen
 
@@ -27,15 +27,15 @@ Sexuelle Gewalt kann auch ohne Berührung geschehen, etwa durch sexuelle Beläst
 
 Manche Kinder erzählen von sich aus. Bei anderen entstehen Sorgen durch eine Äusserung oder eine Veränderung im Verhalten. Rückzug, Ängste oder Schlafprobleme können viele Ursachen haben. Sie beweisen für sich allein keine sexuelle Gewalt. Ebenso schliesst unauffälliges Verhalten einen Übergriff nicht aus.
 
-Nehmen Sie Ihre Beobachtungen ernst und lassen Sie sie fachlich einordnen. Es ist weder Ihre Aufgabe, eine Diagnose zu stellen, noch selbst Beweise zu ermitteln. Eine sorgfältige Abklärung schützt das Kind auch vor vorschnellen Deutungen. [pädiatrie schweiz, Fachbeitrag von Susanna Niehaus und Mischa Oesch, 2025](https://www.paediatrieschweiz.ch/gesprache-mit-vorschulkindern-beim-verdacht-auf-sexualisierte-gewalt/)
+Nimm deine Beobachtungen ernst und lass sie fachlich einordnen. Es ist weder deine Aufgabe, eine Diagnose zu stellen, noch selbst Beweise zu ermitteln. Eine sorgfältige Abklärung schützt das Kind auch vor vorschnellen Deutungen. [pädiatrie schweiz, Fachbeitrag von Susanna Niehaus und Mischa Oesch, 2025](https://www.paediatrieschweiz.ch/gesprache-mit-vorschulkindern-beim-verdacht-auf-sexualisierte-gewalt/)
 
-## Wenn ein Kind Ihnen etwas erzählt
+## Wenn ein Kind dir etwas erzählt
 
-Geben Sie dem Kind Zeit und hören Sie zu. Nehmen Sie seine Worte und Gefühle ernst. Sie können sagen: «Gut, dass du mir das erzählst. Du bist nicht schuld.»
+Gib dem Kind Zeit und hör zu. Nimm seine Worte und Gefühle ernst. Du kannst sagen: «Gut, dass du mir das erzählst. Du bist nicht schuld.»
 
-Drängen Sie das Kind nicht zum Weitererzählen. Vermeiden Sie wiederholte Fragen und Fragen, die bereits eine Antwort nahelegen. Die genaue Befragung gehört in die Hände entsprechend geschulter Fachpersonen. Notieren Sie anschliessend möglichst wortgetreu, was das Kind von sich aus gesagt hat, sowie Datum und Gesprächssituation. Halten Sie Beobachtungen und eigene Vermutungen auseinander. [Kinderschutz Schweiz: Vorgehen bei vermuteter Kindeswohlgefährdung](https://www.kinderschutz.ch/themen/kindswohlgefaehrdung/melderechte-meldepflichten/vorgehen-bei-vermutung-kindesmisshandlung)
+Dräng das Kind nicht zum Weitererzählen. Vermeide wiederholte Fragen und Fragen, die bereits eine Antwort nahelegen. Die genaue Befragung gehört in die Hände entsprechend geschulter Fachpersonen. Notiere anschliessend möglichst wortgetreu, was das Kind von sich aus gesagt hat, sowie Datum und Gesprächssituation. Halte Beobachtungen und eigene Vermutungen auseinander. [Kinderschutz Schweiz: Vorgehen bei vermuteter Kindeswohlgefährdung](https://www.kinderschutz.ch/themen/kindswohlgefaehrdung/melderechte-meldepflichten/vorgehen-bei-vermutung-kindesmisshandlung)
 
-Versprechen Sie keine uneingeschränkte Geheimhaltung. Erklären Sie stattdessen ruhig, dass Sie Unterstützung holen, damit das Kind geschützt werden kann. Konfrontieren Sie die verdächtigte Person bei Verdacht auf sexuelle Gewalt nicht auf eigene Faust. Lassen Sie sich zum weiteren Vorgehen beraten. [Kinderschutz Schweiz: Leitfaden «Kindeswohlgefährdung erkennen und angemessen handeln», insbesondere S. 56](https://www.kinderschutz.ch/media/zanoybpn/kss_leitfaden_3_de_bf_web.pdf)
+Versprich keine uneingeschränkte Geheimhaltung. Erklär stattdessen ruhig, dass du Unterstützung holst, damit das Kind geschützt werden kann. Konfrontiere die verdächtigte Person bei Verdacht auf sexuelle Gewalt nicht auf eigene Faust. Lass dich zum weiteren Vorgehen beraten. [Kinderschutz Schweiz: Leitfaden «Kindeswohlgefährdung erkennen und angemessen handeln», insbesondere S. 56](https://www.kinderschutz.ch/media/zanoybpn/kss_leitfaden_3_de_bf_web.pdf)
 
 ## Wann darf oder muss eine Meldung an die KESB erfolgen?
 
@@ -45,13 +45,13 @@ In der Schweiz gelten bundesrechtliche Regeln. Die Aussage, eine Meldepflicht be
 
 **Meldepflicht:** Art. 314d ZGB verpflichtet bestimmte Fachpersonen mit beruflich regelmässigem Kontakt zu Kindern sowie Personen, die in amtlicher Tätigkeit von einer Gefährdung erfahren, zur Meldung. Voraussetzung sind konkrete Gefährdungshinweise und dass sie der Gefährdung nicht im Rahmen ihrer Tätigkeit Abhilfe schaffen können. Vorbehalten ist das strafrechtliche Berufsgeheimnis. Die Pflicht kann auch durch eine Meldung an die vorgesetzte Person erfüllt werden. Kantone können zusätzliche Meldepflichten vorsehen. [KOKES: Melderechte und Meldepflichten](https://www.kokes.ch/de/dokumentation/empfehlungen/melderechte-und-meldepflichten)
 
-**Berufsgeheimnis:** Für Berufsgeheimnisträgerinnen und Berufsgeheimnisträger gelten besondere Regeln. Liegt die Meldung im Interesse des Kindes, besteht nach Art. 314c Abs. 2 ZGB ein Melderecht; für ihre Hilfspersonen gilt diese Erlaubnis nicht automatisch. Klären Sie bei Unsicherheit Ihre konkrete berufliche Situation mit einer zuständigen Fach- oder Rechtsstelle. [Kantonales Jugendamt Bern: Informationsweitergabe an die KESB](https://www.kja.dij.be.ch/content/dam/kja_dij/dokumente/de/startseite/umfassender-kindesschutz/KJA_FE_Merkblatt-Informationsweitergabe-an-KESB_de.pdf)
+**Berufsgeheimnis:** Für Berufsgeheimnisträgerinnen und Berufsgeheimnisträger gelten besondere Regeln. Liegt die Meldung im Interesse des Kindes, besteht nach Art. 314c Abs. 2 ZGB ein Melderecht; für ihre Hilfspersonen gilt diese Erlaubnis nicht automatisch. Kläre bei Unsicherheit deine konkrete berufliche Situation mit einer zuständigen Fach- oder Rechtsstelle. [Kantonales Jugendamt Bern: Informationsweitergabe an die KESB](https://www.kja.dij.be.ch/content/dam/kja_dij/dokumente/de/startseite/umfassender-kindesschutz/KJA_FE_Merkblatt-Informationsweitergabe-an-KESB_de.pdf)
 
 Eine Gefährdungsmeldung an die KESB und eine Strafanzeige sind unterschiedliche Schritte. Eine Beratung kann helfen, das passende Vorgehen zu klären. Bei akuter Gefahr darf dadurch keine notwendige Notfallhilfe verzögert werden.
 
 ## Schutz beginnt im Alltag – die Verantwortung bleibt bei Erwachsenen
 
-Kinder brauchen altersgerechte Worte für ihren Körper, ihre Gefühle und ihre Grenzen. Sie sollen wissen, dass sie unangenehme Berührungen ablehnen und sich Hilfe holen dürfen. Nehmen Sie auch alltägliche Grenzen ernst, etwa wenn ein Kind keine Umarmung möchte.
+Kinder brauchen altersgerechte Worte für ihren Körper, ihre Gefühle und ihre Grenzen. Sie sollen wissen, dass sie unangenehme Berührungen ablehnen und sich Hilfe holen dürfen. Nimm auch alltägliche Grenzen ernst, etwa wenn ein Kind keine Umarmung möchte.
 
 Aber: Kein Kind trägt die Verantwortung dafür, einen Übergriff zu verhindern. Es ist auch dann nicht schuld, wenn es nicht Nein gesagt hat, erstarrt ist oder lange niemandem etwas erzählt hat. Aufklärung unterstützt Kinder. Sie ersetzt keine aufmerksamen Erwachsenen und keine Schutzstrukturen. [Kinderschutz Schweiz: Prävention in Familien](https://www.kinderschutz.ch/themen/sexualisierte-gewalt/praevention-in-familien)
 
@@ -59,14 +59,14 @@ Für Schulen, Vereine und Einrichtungen bedeutet das: Ansprechpersonen müssen b
 
 Für B&U BundU® gehört das zu einer Haltung der Präsenz und Verantwortung. Beziehung bedeutet, erreichbar zu bleiben. Schutz bedeutet, Grenzen zu vertreten und bei einer Gefährdung Unterstützung beizuziehen. Die Verantwortung für einen Übergriff liegt bei der Person, die ihn begeht.
 
-## Hier finden Sie Unterstützung in der Schweiz
+## Hier findest du Unterstützung in der Schweiz
 
 - **Akute Gefahr: Polizei 117. Medizinischer Notfall: 144.** [Offizielle Notrufnummern](https://www.bakom.admin.ch/de/weitere-nummern-kostenpflichtig-oder-gratis)
 - **Opferhilfe: Telefon 142.** Schweizweit rund um die Uhr, kostenlos und vertraulich; auf Wunsch anonym. Auch Angehörige und nahestehende Personen können sich beraten lassen. Eine Strafanzeige ist keine Voraussetzung. Die 142 ist eine Beratungsnummer und ersetzt keinen Notruf. [Opferhilfe Schweiz](https://www.opferhilfe-schweiz.ch/de/was-ist-opferhilfe/beratung/)
 - **Für Kinder und Jugendliche: Telefon 147 von Pro Juventute.** Telefonisch rund um die Uhr, kostenlos und vertraulich. Für schriftliche Angebote gelten eigene Antwortzeiten. [Beratung + Hilfe 147](https://www.147.ch/de/counseling/147/)
 - **Für die weitere Begleitung:** Kantonale Opferhilfe-Beratungsstellen vermitteln passende Unterstützung. Direkte Beratungs- und Öffnungszeiten unterscheiden sich je nach Stelle. [Beratungsstellen finden](https://www.opferhilfe-schweiz.ch/de/wo-finde-ich-hilfe/)
 
-Sie müssen nicht zuerst alles sicher wissen, um sich beraten zu lassen. Ein Gespräch mit einer Fachstelle kann der erste Schritt sein, um ein Kind wirksam zu schützen.
+Du musst nicht zuerst alles sicher wissen, um dich beraten zu lassen. Ein Gespräch mit einer Fachstelle kann der erste Schritt sein, um ein Kind wirksam zu schützen.
 
 **Walter Uehli · B&U BundU® · Akkreditierter Berater Bündner Standard**
 

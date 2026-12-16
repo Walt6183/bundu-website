@@ -5,7 +5,7 @@ datum: 2026-12-22
 rubrik: Familienalltag
 zielgruppe: Eltern
 autor: Walter Uehli
-status: entwurf
+status: veroeffentlicht
 teaser: Über die Festtage wollen viele Verwandte ein Küsschen oder eine Umarmung. Was tun, wenn dein Kind nicht will? Warum sein Nein zählt und wie du es begleitest, ohne die Grosseltern vor den Kopf zu stossen.
 ---
 

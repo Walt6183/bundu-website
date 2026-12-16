@@ -1,0 +1,76 @@
+name: Wissen und Impulse – freigegebene Artikel
+on:
+  schedule:
+    # 08.17 Uhr Zürich im Winter. Keine Veröffentlichung ausserhalb der drei Daten.
+    - cron: '17 7 22,29 12 *'
+    - cron: '17 7 5 1 *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: wissen-impulse-2026-12
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+      pull-requests: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Freigaben prüfen und nur am Erscheinungstag zusammenführen
+        id: publish
+        shell: bash
+        run: |
+          set -euo pipefail
+          today=$(TZ=Europe/Zurich date +%F)
+          while read -r day slug pr sha; do
+            url="repos/$REPO/pulls/$pr"
+            info=$(gh api "$url")
+            jq -e --arg sha "$sha" --arg repo "$REPO" '.base.ref == "main" and .head.repo.full_name == $repo and .head.sha == $sha and .changed_files == 1' <<<"$info" > /dev/null
+            path="content/artikel/$day-$slug.md"
+            test "$(gh api "$url/files" --jq '.[0].filename')" = "$path"
+            if [[ $(jq -r .merged <<<"$info") == true ]]; then
+              echo "Bereits veröffentlicht: $day #$pr"
+              continue
+            fi
+            if [[ "$day" != "$today" ]]; then
+              echo "Unverändert: $day #$pr"
+              continue
+            fi
+            jq -e '.state == "open" and .draft == false' <<<"$info" > /dev/null
+            gh api --method PUT "$url/merge" -f sha="$sha" -f merge_method=squash --jq '.merged' | grep -qx true
+            echo "slug=$slug" >> "$GITHUB_OUTPUT"
+          done <<'DATES'
+          2026-12-22 familienfeste-ohne-erzwungene-naehe 16 2b903f1443116def607e1f687ffa52fe2a0a2c99
+          2026-12-29 nach-einem-schwierigen-vorfall 17 709ef412a4f98d6642fd7d02d9a342a247101bae
+          2027-01-05 hausaufgaben-ohne-taeglichen-machtkampf 18 e15ebef9a3d2a97d6dfd4543b54550837f4c0b28
+          DATES
+      - name: Startseite, Übersicht und Beitrag auf bundu.ch kontrollieren
+        if: steps.publish.outputs.slug != ''
+        env:
+          SLUG: ${{ steps.publish.outputs.slug }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          path="/wissen-impulse/$SLUG/"
+          for i in {1..30}; do
+            if curl -fsSL --max-time 12 "https://bundu.ch$path" -o artikel &&
+               grep -q '<h1' artikel &&
+               curl -fsSL --max-time 12 https://bundu.ch/wissen-impulse/ -o liste &&
+               grep -Fq "href=\"$path\"" liste &&
+               curl -fsSL --max-time 12 https://bundu.ch/ -o home &&
+               grep -Fq "href=\"$path\"" home; then
+              echo "Online auf https://bundu.ch$path"
+              exit 0
+            fi
+            sleep 25
+          done
+          echo "::error::Live-Prüfung fehlgeschlagen. Hostinger-Build und Cache prüfen."
+          exit 1

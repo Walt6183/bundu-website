@@ -5,7 +5,7 @@ datum: 2026-12-15
 rubrik: Familienalltag
 zielgruppe: Eltern
 autor: Walter Uehli
-status: entwurf
+status: veroeffentlicht
 teaser: Viele Familienkonflikte folgen einem Muster. Wenn du es kennst, kannst du vor dem nächsten Streit etwas verändern. Drei Ansatzpunkte, die sich bewährt haben.
 ---
 

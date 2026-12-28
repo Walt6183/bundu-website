@@ -1,9 +1,9 @@
 name: Wissen und Impulse – freigegebene Artikel
 on:
   schedule:
-    # 08.17 Uhr Zürich im Winter. Keine Veröffentlichung ausserhalb der drei Daten.
+    # 08.17 Uhr Zürich im Winter. Keine Veröffentlichung ausserhalb der eingetragenen Daten.
     - cron: '17 7 22,29 12 *'
-    - cron: '17 7 5 1 *'
+    - cron: '17 7 5,12,19 1 *'
   workflow_dispatch:
 
 permissions: {}
@@ -51,6 +51,8 @@ jobs:
           2026-12-22 familienfeste-ohne-erzwungene-naehe 16 2b903f1443116def607e1f687ffa52fe2a0a2c99
           2026-12-29 nach-einem-schwierigen-vorfall 17 709ef412a4f98d6642fd7d02d9a342a247101bae
           2027-01-05 hausaufgaben-ohne-taeglichen-machtkampf 18 e15ebef9a3d2a97d6dfd4543b54550837f4c0b28
+          2027-01-12 kleine-kontaktmomente 20 e635f9d4b9aba05be1fa2ef2a5439cd2dd1b5bb4
+          2027-01-19 wachsame-sorge 21 73a5f443c442d5e7a5e03183537609ab6e3d71c3
           DATES
       - name: Startseite, Übersicht und Beitrag auf bundu.ch kontrollieren
         if: steps.publish.outputs.slug != ''

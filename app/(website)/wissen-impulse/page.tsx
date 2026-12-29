@@ -35,6 +35,9 @@ export default function WissenImpulse() {
                     <ArtikelKarte key={a.slug} artikel={a} />
                   ))}
                 </div>
+                {r === 'Familienalltag' && (
+                  <p className="mt-6"><a className="textlink" href="/eltern/#familien-radar">Zum Elternpodcast Familien Radar</a></p>
+                )}
               </section>
             )
           })}

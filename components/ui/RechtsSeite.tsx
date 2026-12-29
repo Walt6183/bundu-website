@@ -42,6 +42,10 @@ export default function RechtsSeite({ art }: { art: 'impressum' | 'datenschutz' 
           ) : (
             <>
               <h1 className="mb-8 text-[2rem] lg:text-[2.5rem]">Datenschutz</h1>
+              <section id="podcast" className="mb-8 max-w-[800px] scroll-mt-24">
+                <h2 className="mb-3 text-xl">Podcast «Familien Radar»</h2>
+                <p>Erst wenn du die Wiedergabe startest, ruft dein Browser die Audiodatei bei LetsCast ab. Dabei erhält LetsCast deine IP-Adresse und technische Angaben zu deinem Browser. Wenn du den Spotify-Link öffnest, wechselst du zu Spotify.</p>
+              </section>
               <Script src={PRIVACYBEE.datenschutzSkript} strategy="afterInteractive" />
               <privacybee-widget website-id={PRIVACYBEE.websiteId} type="dsg" lang={PRIVACYBEE.sprache}></privacybee-widget>
             </>

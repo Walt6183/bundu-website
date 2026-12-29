@@ -51,6 +51,13 @@ export default async function ArtikelSeite({ params }: Props) {
             {a.autor} · <time dateTime={a.datum}>{datumLesbar(a.datum)}</time>
           </p>
           <ArtikelText artikel={a} />
+          {a.slug === 'wenn-es-abends-kracht' && (
+            <aside className="mt-8 max-w-[800px] rounded-lg bg-[#edf8fa] p-6">
+              <h2 className="text-xl">Zum Weiterhören</h2>
+              <p className="mt-2">Wie viel Rhythmus braucht ein Kind? In «Familien Radar» sprechen Esther und ich über wiederkehrende Abläufe im Alltag.</p>
+              <a className="textlink mt-3 inline-block" href="https://letscast.fm/sites/familien-radar-b-u-bundu-online-6f440f6d/episode/tagesstruktur">«Tagesstruktur» auf LetsCast hören</a>
+            </aside>
+          )}
         </article>
         {weitere.length ? (
           <section className="container-b pb-12 lg:pb-16" aria-labelledby="weitere">

@@ -1,3 +1,4 @@
+import FamilienRadar from '@/components/ui/FamilienRadar'
 import { Fragment, type ReactNode } from 'react'
 import Link from 'next/link'
 import Footer from '@/components/layout/FussBereich'
@@ -532,6 +533,7 @@ export default function Seite({ route }: { route: string }) {
           if (foto) zeileVergeben = true
           return (
             <Fragment key={a.name}>
+              {route === '/eltern/' && a.name === '4. Person' && <FamilienRadar />}
               <section id={id} className={hell ? 'bg-grey-light' : 'bg-white'}>
                 <div
                   className={`container-b py-12 lg:py-16 ${foto ? 'grid gap-8 md:grid-cols-[1fr_minmax(0,480px)] md:items-center' : ''}`}

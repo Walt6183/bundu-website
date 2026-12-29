@@ -5,7 +5,7 @@ datum: 2026-12-29
 rubrik: Pädagogische Praxis
 zielgruppe: Fachpersonen
 autor: Walter Uehli
-status: entwurf
+status: veroeffentlicht
 teaser: Nach einem schweren Vorfall geht der Alltag weiter, oft zu schnell. Was ein Team in den Stunden und Tagen danach braucht, damit der Vorfall nicht weiterwirkt, und was der Bündner Standard dazu vorsieht.
 ---
 

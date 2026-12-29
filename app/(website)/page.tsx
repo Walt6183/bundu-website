@@ -1,3 +1,4 @@
+import FamilienRadar from '@/components/ui/FamilienRadar'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Footer from '@/components/layout/Footer'
@@ -104,6 +105,8 @@ export default function Weiche() {
             </div>
           </section>
         ) : null}
+
+        <FamilienRadar kurz />
 
         {/* Weiss wie jeder letzte Abschnitt (hebt sich vom Fuss ab), zum Porträt trennt eine feine Linie. */}
         <section className="bg-white">

@@ -28,6 +28,7 @@ const PAARE: [string, string][] = [
 const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
+      { protocol: 'https', hostname: 'lcdn.letscast.fm', pathname: '/media/podcast/eb96bcf8/episode/**' },
       {
         protocol: 'https',
         hostname: 'cdn.sanity.io',

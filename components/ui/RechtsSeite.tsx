@@ -6,8 +6,7 @@ import { IMPRESSUM } from '@/content/impressum'
 import T from '@/components/ui/T'
 import { SEITE1 } from '@/content/texte'
 
-// Impressum: Text des Inhabers aus content/impressum.ts, ohne JavaScript sichtbar, kein Skript ausser dem Banner (Phase 3b, Auftrag 7).
-// Datenschutz: Widget von PrivacyBee, das Skript lädt nur auf der eigenen Seite. Den Rechtstext liefert der Dienst.
+// Jede Seite lädt nur das zugehörige PrivacyBee-Widget.
 export default function RechtsSeite({ art }: { art: 'impressum' | 'datenschutz' }) {
   return (
     <>
@@ -16,27 +15,31 @@ export default function RechtsSeite({ art }: { art: 'impressum' | 'datenschutz' 
         <div className="container-b py-12 lg:py-16">
           {art === 'impressum' ? (
             <>
-              <h1 className="mb-8 text-[2rem] lg:text-[2.5rem]">{IMPRESSUM.h1}</h1>
-              <div className="flex max-w-[800px] flex-col gap-6">
-                {IMPRESSUM.absaetze.map((zeilen, i) => (
-                  <p key={i}>
-                    {zeilen.map((z, j) => (
-                      <span key={j} className="block">
-                        {z.split(/(CHE-[\d.]+)/).map((t, k) =>
-                          k % 2 === 1 ? (
-                            <span key={k} className="nowrap">
-                              {t}
-                            </span>
-                          ) : (
-                            <T key={k} bind={false}>
-                              {t}
-                            </T>
-                          ),
-                        )}
-                      </span>
-                    ))}
-                  </p>
-                ))}
+              <Script src={PRIVACYBEE.impressumSkript} strategy="afterInteractive" />
+              <imprint-widget className="peer block" data-website-id={PRIVACYBEE.websiteId} lang={PRIVACYBEE.sprache} />
+              <div className="peer-[:defined]:hidden">
+                <h1 className="mb-8 text-[2rem] lg:text-[2.5rem]">{IMPRESSUM.h1}</h1>
+                <div className="flex max-w-[800px] flex-col gap-6">
+                  {IMPRESSUM.absaetze.map((zeilen, i) => (
+                    <p key={i}>
+                      {zeilen.map((z, j) => (
+                        <span key={j} className="block">
+                          {z.split(/(CHE-[\d.]+)/).map((t, k) =>
+                            k % 2 === 1 ? (
+                              <span key={k} className="nowrap">
+                                {t}
+                              </span>
+                            ) : (
+                              <T key={k} bind={false}>
+                                {t}
+                              </T>
+                            ),
+                          )}
+                        </span>
+                      ))}
+                    </p>
+                  ))}
+                </div>
               </div>
             </>
           ) : (

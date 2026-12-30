@@ -16,8 +16,15 @@ export default function RechtsSeite({ art }: { art: 'impressum' | 'datenschutz' 
           {art === 'impressum' ? (
             <>
               <Script src={PRIVACYBEE.impressumSkript} strategy="afterInteractive" />
-              <imprint-widget className="peer block" data-website-id={PRIVACYBEE.websiteId} lang={PRIVACYBEE.sprache} />
-              <div className="peer-[:defined]:hidden">
+              {/* PrivacyBee verwaltet das Element selbst. Bei erneuter Navigation darf React
+                  daran keine internen Eigenschaften setzen. Nur feste Werte aus konfig.ts. */}
+              <div
+                className="peer"
+                dangerouslySetInnerHTML={{
+                  __html: `<imprint-widget data-website-id="${PRIVACYBEE.websiteId}" lang="${PRIVACYBEE.sprache}"></imprint-widget>`,
+                }}
+              />
+              <div className="peer-has-[imprint-widget:defined]:hidden">
                 <h1 className="mb-8 text-[2rem] lg:text-[2.5rem]">{IMPRESSUM.h1}</h1>
                 <div className="flex max-w-[800px] flex-col gap-6">
                   {IMPRESSUM.absaetze.map((zeilen, i) => (

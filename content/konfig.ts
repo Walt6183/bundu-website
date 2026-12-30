@@ -27,6 +27,7 @@ export const PRIVACYBEE = {
   websiteId: 'cm5cc17et0029m2ibxw5ya0f7',
   sprache: 'de',
   bannerSkript: 'https://app.privacybee.io/cookie-banner.js',
+  impressumSkript: 'https://app.privacybee.io/imprint-widget.js',
   datenschutzSkript: 'https://app.privacybee.io/widget.js',
 } as const
 

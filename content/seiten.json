@@ -6604,13 +6604,13 @@
       },
       {
        "k": "punkt",
-       "wert": "© 2027 B&U BundU®",
+       "wert": "© {jahr} B&U BundU®",
        "kinder": [],
        "gruppe": null,
        "wert_teile": [
         {
          "t": "text",
-         "s": "© 2027 B&U BundU®"
+         "s": "© {jahr} B&U BundU®"
         }
        ],
        "wert_ph": []
@@ -6705,7 +6705,7 @@
     "teile": [
      {
       "t": "text",
-      "s": "© 2027 B&U BundU®"
+      "s": "© {jahr} B&U BundU®"
      }
     ]
    }
@@ -6784,7 +6784,7 @@
     "teile": [
      {
       "t": "text",
-      "s": "© 2027 B&U BundU®"
+      "s": "© {jahr} B&U BundU®"
      }
     ]
    }
@@ -6863,7 +6863,7 @@
     "teile": [
      {
       "t": "text",
-      "s": "© 2027 B&U BundU®"
+      "s": "© {jahr} B&U BundU®"
      }
     ]
    }

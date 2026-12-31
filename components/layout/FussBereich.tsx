@@ -1,3 +1,4 @@
+import Copyright from './Copyright'
 import Image from 'next/image'
 import { LOGO } from '@/content/texte'
 import PrivacyLink from '@/components/layout/PrivacyLink'
@@ -16,7 +17,11 @@ export default function FussBereich({ zeilen }: { zeilen: FussZeile[] }) {
               key={i}
               className={i === 0 ? 'nowrap font-heading text-xl font-bold text-navy' : 'max-w-[800px]'}
             >
-              <Teile teile={z.teile} bind={false} />
+              {z.teile.length === 1 && z.teile[0].s.startsWith('© {jahr}') ? (
+                <Copyright text={z.teile[0].s} />
+              ) : (
+                <Teile teile={z.teile} bind={false} />
+              )}
               {z.teile.some((t) => t.t === 'link' && t.href === '/datenschutz/') ? (
                 <>
                   {' · '}

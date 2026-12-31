@@ -81,7 +81,7 @@ export const SEITE1 = {
   fuss: {
     marke: 'B&U BundU®',
     zeile: ['Walter Uehli', 'Impressum', 'Datenschutz'],
-    copyright: '© 2027 B&U BundU®',
+    copyright: '© {jahr} B&U BundU®',
   },
 } as const
 
@@ -144,7 +144,7 @@ export const SEITE2 = {
     marke: 'B&U BundU®',
     eltern: { vor: 'Für Eltern: ', link: 'Zum Bereich Eltern' },
     zeile: ['Walter Uehli', 'Impressum', 'Datenschutz'],
-    copyright: '© 2027 B&U BundU®',
+    copyright: '© {jahr} B&U BundU®',
   },
 } as const
 
@@ -228,7 +228,7 @@ export const SEITE3 = {
       link: 'Zu den Angeboten für Einrichtungen',
     },
     zeile: ['Walter Uehli', 'Impressum', 'Datenschutz'],
-    copyright: '© 2027 B&U BundU®',
+    copyright: '© {jahr} B&U BundU®',
   },
 } as const
 

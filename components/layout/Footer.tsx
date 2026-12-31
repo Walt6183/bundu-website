@@ -1,3 +1,4 @@
+import Copyright from './Copyright'
 import type { ReactNode } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -35,7 +36,7 @@ export default function Footer({ marke, zeile, copyright, vorne }: Props) {
             {' · '}
             <PrivacyLink />
           </p>
-          <p>{copyright}</p>
+          <p><Copyright text={copyright} /></p>
         </div>
         <Image
           src={LOGO.src}
